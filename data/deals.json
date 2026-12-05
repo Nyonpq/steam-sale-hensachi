@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-05T05:31:25.832Z",
+  "fetchedAt": "2026-12-05T15:00:03.635Z",
   "currency": "JPY",
-  "count": 37,
+  "count": 36,
   "averageDiscount": 30.3,
   "deals": [
     {
@@ -25,7 +25,7 @@
       "shortDescription": "心の闇と戦う少女マデリンとともに、セレステ山の頂上を目指せ。気軽に遊べて奥が深い、手に汗握るアクションゲーム。数百におよぶ難関に立ち向かい、聖山の怪しげな秘密を探り、謎に迫れ。",
       "reviewSnippet": "",
       "rawScore": 33.75,
-      "hensachi": 74.4,
+      "hensachi": 74.6,
       "rank": 1
     },
     {
@@ -47,7 +47,7 @@
       "shortDescription": "山々に囲まれた日本の田舎町・戎ヶ丘に住む主人公の高校生・深水雛子（しみず ひなこ）。彼女の日常は、謎の白い「バケモノ」によって突如崩れ去った。変り果てた見慣れた町を探索し、戦い、謎を解きながら、やがて彼女はある「結末」にたどり着く。",
       "reviewSnippet": "",
       "rawScore": 32.4,
-      "hensachi": 72.8,
+      "hensachi": 72.9,
       "rank": 2
     },
     {
@@ -68,7 +68,7 @@
       "shortDescription": "『サイバーパンク2077』――未来の巨大都市ナイトシティを舞台にしたオープンワールド・アクションアドベンチャーRPG",
       "reviewSnippet": "",
       "rawScore": 31.5,
-      "hensachi": 71.7,
+      "hensachi": 71.8,
       "rank": 3
     },
     {
@@ -89,7 +89,7 @@
       "shortDescription": "『ウィッチャー３ ワイルドハント リマスター』――数々のアップグレードと機能を導入し、ダークファンタジーのオープンワールドを舞台とした傑作ロールプレイングゲームを現代向けに刷新。怪物狩りを生業とするウィッチャー、「リヴィアのゲラルト」となり、養女のシリを見つけ出す冒険へと身を投じよう。",
       "reviewSnippet": "",
       "rawScore": 27,
-      "hensachi": 66.2,
+      "hensachi": 66.3,
       "rank": 4
     },
     {
@@ -112,7 +112,7 @@
       "shortDescription": "大ヒットの『グランド・セフト・オートV』と「GTAオンライン」を体験しよう - 新世代用に美麗なグラフィック、短縮されたロード時間、3Dオーディオなどのアップグレード。さらに、「GTAオンライン」プレイヤー用の限定コンテンツなど。",
       "reviewSnippet": "",
       "rawScore": 25.2,
-      "hensachi": 64,
+      "hensachi": 64.1,
       "rank": 5
     },
     {
@@ -131,7 +131,7 @@
       "shortDescription": "",
       "reviewSnippet": "",
       "rawScore": 25.2,
-      "hensachi": 64,
+      "hensachi": 64.1,
       "rank": 6
     },
     {
@@ -160,21 +160,23 @@
       "rank": 7
     },
     {
-      "appid": 2138330,
-      "name": "サイバーパンク2077：仮初めの自由",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
+      "appid": 5556050,
+      "name": "Spot the Symbol",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556050/454eb7d56fbcc46549be96e2285f8e694ae27393/header.jpg?t=1796475175",
       "discountPercent": 40,
-      "initialPriceCents": 430900,
-      "finalPriceCents": 258500,
+      "initialPriceCents": 28000,
+      "finalPriceCents": 16800,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/2138330/",
+      "storeUrl": "https://store.steampowered.com/app/5556050/",
       "genres": [
-        "RPG"
+        "カジュアル",
+        "インディー",
+        "ストラテジー"
       ],
       "supportsJapanese": true,
-      "releaseYear": 2023,
-      "shortDescription": "『サイバーパンク2077』に、スパイスリラーをテーマとした拡張パック「仮初めの自由」が新登場。ナイトシティで生きる傭兵、Vに待つ新たな任務とは？スパイのソロモン・リードと共に、踏みにじまれた忠誠心と熾烈な権力闘争が絡み合うスパイの世界へと身を投じろ",
+      "releaseYear": 2026,
+      "shortDescription": "A calm, colorful collection of quick brain games about seeing what’s hidden. Race your friends to the answer, and sneak in a little sabotage when they pull ahead.",
       "reviewSnippet": "",
       "rawScore": 18,
       "hensachi": 55.3,
@@ -204,22 +206,21 @@
       "rank": 9
     },
     {
-      "appid": 4334960,
-      "name": "Office Sluts",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4334960/0370000843ad574d50b0f10d351d13b58bd919cc/header_japanese.jpg?t=1796416341",
+      "appid": 5608850,
+      "name": "ファンタジーアビス",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608850/c89ee62bc00026c2b72b621413aab2eb074f0324/header_japanese.jpg?t=1796429962",
       "discountPercent": 40,
-      "initialPriceCents": 190000,
-      "finalPriceCents": 114000,
+      "initialPriceCents": 331900,
+      "finalPriceCents": 199100,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/4334960/",
+      "storeUrl": "https://store.steampowered.com/app/5608850/",
       "genres": [
-        "アドベンチャー",
-        "カジュアル"
+        "RPG"
       ],
       "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "リアルタイムのセックス物理演算、ミニゲーム、体型スライダー、衣装を備えたインタラクティブなNSFW AVN。Sindicate Insuranceを所有し、全10万語の完結したダークな物語で女性たちを手に入れよう。",
+      "shortDescription": "戴冠の前夜、国中の鐘が鳴った。翌朝、人々は王女セレスの妹の名を忘れていた。『ファンタジーアビス』は、失われた名前と記憶を追うドット絵のコマンドバトルRPG。総勢15人の仲間から出撃する5人を選び、戦いの中でひらめく武器技と、最大5人の連携で四聖天魔に挑もう。",
       "reviewSnippet": "",
       "rawScore": 18,
       "hensachi": 55.3,
@@ -294,74 +295,6 @@
       "rank": 13
     },
     {
-      "appid": 5513230,
-      "name": "Puzzle Duel: Animal Gem Battle",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513230/2830cf3c27ecf8e7ca71b737888326ee1bc0b4b0/header_japanese.jpg?t=1796427310",
-      "discountPercent": 30,
-      "initialPriceCents": 70500,
-      "finalPriceCents": 49300,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5513230/",
-      "genres": [
-        "カジュアル",
-        "インディー",
-        "ストラテジー"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "宝石を順番にクリックして技を放て！パズルデュエルは、パズルと格闘ゲームが出会うスピーディーな1対1バトル。技デッキを組み、かわいい動物ファイターを選び、必殺技で相手を空中へ打ち上げ、45秒の対戦でランクを駆け上がろう。",
-      "reviewSnippet": "",
-      "rawScore": 13.5,
-      "hensachi": 49.8,
-      "rank": 14
-    },
-    {
-      "appid": 5176820,
-      "name": "DEAD TIME",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5176820/e13ccc70602a20331fbb65ffb6b27a40671058bb/header.jpg?t=1796420639",
-      "discountPercent": 30,
-      "initialPriceCents": 90500,
-      "finalPriceCents": 63300,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5176820/",
-      "genres": [
-        "カジュアル",
-        "インディー",
-        "ストラテジー"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "ストップウォッチは誰にも見えない。ソウルの24時間コインランドリーから流れる無許可の生放送。椅子にベルトで固定された2〜8人、全員の頭上には水の入ったバケツ。時間を目測し、はったりをかけ、ダウトをかける。外せばバケツがひっくり返り、ずぶ濡れのロボットが生放送でショートする。ローカル、オンライン、ボット相手、そして1〜8人の協力プレイ。",
-      "reviewSnippet": "",
-      "rawScore": 13.5,
-      "hensachi": 49.8,
-      "rank": 15
-    },
-    {
-      "appid": 5623210,
-      "name": "Last Latch",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623210/f6bae4c8d696e91ec505445874a5d7a4167e1ba7/header.jpg?t=1796421453",
-      "discountPercent": 30,
-      "initialPriceCents": 300000,
-      "finalPriceCents": 210000,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5623210/",
-      "genres": [
-        "アドベンチャー",
-        "インディー"
-      ],
-      "supportsJapanese": false,
-      "releaseYear": 2026,
-      "shortDescription": "Solve 40 first-person escape rooms. Examine objects up close, connect clues, and test your ideas on the mechanisms themselves. Play solo or in online co-op with up to eight players, from a locked basement to the bridge of a spaceship.",
-      "reviewSnippet": "",
-      "rawScore": 13.5,
-      "hensachi": 49.8,
-      "rank": 16
-    },
-    {
       "appid": 1623730,
       "name": "Palworld / パルワールド",
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
@@ -384,7 +317,7 @@
       "reviewSnippet": "",
       "rawScore": 13.5,
       "hensachi": 49.8,
-      "rank": 17
+      "rank": 14
     },
     {
       "appid": 2246340,
@@ -408,7 +341,7 @@
       "reviewSnippet": "",
       "rawScore": 11.25,
       "hensachi": 47.1,
-      "rank": 18
+      "rank": 15
     },
     {
       "appid": 2932600,
@@ -432,7 +365,7 @@
       "reviewSnippet": "",
       "rawScore": 11.25,
       "hensachi": 47.1,
-      "rank": 19
+      "rank": 16
     },
     {
       "appid": 4357130,
@@ -455,30 +388,28 @@
       "reviewSnippet": "",
       "rawScore": 11.25,
       "hensachi": 47.1,
-      "rank": 20
+      "rank": 17
     },
     {
-      "appid": 5481640,
-      "name": "Grounds Crew",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481640/1935c3e62ad53c90e699b62e329387d95aa2a4cb/header.jpg?t=1796418038",
-      "discountPercent": 25,
+      "appid": 5279840,
+      "name": "SCRAPSCRAP",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796264987",
+      "discountPercent": 20,
       "initialPriceCents": 115000,
-      "finalPriceCents": 86200,
+      "finalPriceCents": 92000,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5481640/",
+      "storeUrl": "https://store.steampowered.com/app/5279840/",
       "genres": [
-        "カジュアル",
-        "インディー",
         "シミュレーション"
       ],
-      "supportsJapanese": false,
+      "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "Mow it. Blow it. Plow it. Take on 80 grounds-keeping jobs with a robot mower, a tractor and gang mower, a leaf blower and a snow blower. Lay perfect stripes, clear every leaf and push back the snow, from backyards and golf courses to castles and Christmas markets.",
+      "shortDescription": "あなたは人類が残したゴミをすべて片付けるため、ひとり取り残されたロボット。ゴミを一つずつ解体し、ツールやアップグレード、そして頼れるお手伝いボットたちへとリサイクルしよう。ゴミを積み上げて地球をよみがえらせる、物理演算インクリメンタルゲーム。ソロでも、最大2人のフレンドとの協力プレイでも遊べる。",
       "reviewSnippet": "",
-      "rawScore": 11.25,
-      "hensachi": 47.1,
-      "rank": 21
+      "rawScore": 9,
+      "hensachi": 44.3,
+      "rank": 18
     },
     {
       "appid": 2638890,
@@ -500,29 +431,31 @@
       "shortDescription": "血で血を洗う至高の剣戟アクション。不可思議に変貌した京都で異形・幻魔を斬りまくるのは、「鬼の篭手」をつけた一人の侍。壮絶な剣戟で血に塗れながら戦う理由を問う。己の進む道は、いったいどこに行きつくのか。",
       "reviewSnippet": "",
       "rawScore": 9,
-      "hensachi": 44.4,
-      "rank": 22
+      "hensachi": 44.3,
+      "rank": 19
     },
     {
-      "appid": 5279840,
-      "name": "SCRAPSCRAP",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796264987",
+      "appid": 5527800,
+      "name": "No Asteroids",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1796320161",
       "discountPercent": 20,
       "initialPriceCents": 115000,
       "finalPriceCents": 92000,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5279840/",
+      "storeUrl": "https://store.steampowered.com/app/5527800/",
       "genres": [
+        "カジュアル",
+        "インディー",
         "シミュレーション"
       ],
       "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "あなたは人類が残したゴミをすべて片付けるため、ひとり取り残されたロボット。ゴミを一つずつ解体し、ツールやアップグレード、そして頼れるお手伝いボットたちへとリサイクルしよう。ゴミを積み上げて地球をよみがえらせる、物理演算インクリメンタルゲーム。ソロでも、最大2人のフレンドとの協力プレイでも遊べる。",
+      "shortDescription": "90日後、小惑星が地球に衝突する。政府が入札を開くと、来たのは自前のつるはしを持った鉱夫一人。金はいらない、小惑星が自分で払うと言う。一人称視点で500万m³を掘り、鉱石を売り、あなたが掘っている間も撃ち続ける母船の砲台を買おう。ソロでも、最大8人のオンライン協力プレイでも遊べる。",
       "reviewSnippet": "",
       "rawScore": 9,
-      "hensachi": 44.4,
-      "rank": 23
+      "hensachi": 44.3,
+      "rank": 20
     },
     {
       "appid": 5427110,
@@ -544,8 +477,121 @@
       "shortDescription": "Lost Bitcoin は、巨大なスクラップ置き場を舞台にした採掘＆自動化ゲーム。スクラップを集めて燃やしてコインに変え、アップグレードを買い、あなたの代わりに働く工場を建てよう。箱や金庫をこじ開け、すべてのUSBメモリを調べて、失くしたビットコインウォレットを見つけ出せ。",
       "reviewSnippet": "",
       "rawScore": 9,
-      "hensachi": 44.4,
+      "hensachi": 44.3,
+      "rank": 21
+    },
+    {
+      "appid": 5533980,
+      "name": "The Plushie Atelier",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533980/3ac2e951053fd0128962f9c89e998d656f62de93/header.jpg?t=1796480072",
+      "discountPercent": 20,
+      "initialPriceCents": 195000,
+      "finalPriceCents": 156000,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5533980/",
+      "genres": [
+        "カジュアル",
+        "インディー",
+        "シミュレーション"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "ボタンの目が取れかけたクマさん。中綿がへたってしまったウサギさん。そして、作業台の真ん中ですやすや眠る猫。The Plushie Atelier へようこそ。大切なぬいぐるみが集まる、あなたの小さな工房です。",
+      "reviewSnippet": "",
+      "rawScore": 9,
+      "hensachi": 44.3,
+      "rank": 22
+    },
+    {
+      "appid": 5558520,
+      "name": "Wakelocked",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558520/9415b265b91efeef8cebb2f0d9fc6e770d233b16/header.jpg?t=1796465898",
+      "discountPercent": 20,
+      "initialPriceCents": 140000,
+      "finalPriceCents": 112000,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5558520/",
+      "genres": [
+        "アドベンチャー",
+        "インディー",
+        "RPG"
+      ],
+      "supportsJapanese": false,
+      "releaseYear": 2026,
+      "shortDescription": "A calm morning at sea. A storm out of nowhere at sunset. A flash of light at dawn, and the same morning again. You're Cal, a fisherman alone on his boat, and nobody's going to explain what's happening. Take the wheel, ride the waves and find your own way home.",
+      "reviewSnippet": "",
+      "rawScore": 9,
+      "hensachi": 44.3,
+      "rank": 23
+    },
+    {
+      "appid": 5002300,
+      "name": "僕と両想いのオタク女子",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002300/6302ff57de9347d10d30d6055f35d18f5ea3dec0/header_japanese.jpg?t=1796467686",
+      "discountPercent": 20,
+      "initialPriceCents": 80000,
+      "finalPriceCents": 64000,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5002300/",
+      "genres": [
+        "カジュアル",
+        "インディー",
+        "RPG",
+        "ストラテジー"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "『僕と両思いのオタク女子』は、マップ探索や謎解き、多彩なミニゲーム要素を融合させたRPGです。 アニメ研究会のメンバー・悠一は、同人誌即売会の打ち上げの場で、ずっと片思いしていたサークルの女の子・真紀に告白しようと決意する。しかし、次第にエスカレートしていく「王様ゲーム」をきっかけに……",
+      "reviewSnippet": "",
+      "rawScore": 9,
+      "hensachi": 44.3,
       "rank": 24
+    },
+    {
+      "appid": 5612110,
+      "name": "Night of the Yokai",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612110/3cec7e451967fc9c507224b840e33222657eeb5a/header.jpg?t=1796443582",
+      "discountPercent": 20,
+      "initialPriceCents": 69000,
+      "finalPriceCents": 55200,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5612110/",
+      "genres": [
+        "アクション",
+        "インディー"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "浮世絵のような夜の世界で、妖怪の弾幕をかいくぐるシングルプレイの2Dアクションローグライト。戦い方の異なる4人から一人を選び、戦闘で得た装備と技を組み合わせて、次々と現れる妖怪や強大なボスに挑め。",
+      "reviewSnippet": "",
+      "rawScore": 9,
+      "hensachi": 44.3,
+      "rank": 25
+    },
+    {
+      "appid": 4826880,
+      "name": "Plunderfall",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826880/8bd02edd7091316ab1b02c66ae0434b4dc2814f0/header.jpg?t=1796443577",
+      "discountPercent": 20,
+      "initialPriceCents": 70500,
+      "finalPriceCents": 56400,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/4826880/",
+      "genres": [
+        "インディー"
+      ],
+      "supportsJapanese": false,
+      "releaseYear": 2026,
+      "shortDescription": "Betrayed and stranded on a raft, fight back in this open-seas pirate survivors-like roguelite. Plunder resources, upgrade your hideout, unlock ships and weapons, rescue your crew, defeat traitor captains, and claim their relics to conquer new waters.",
+      "reviewSnippet": "",
+      "rawScore": 9,
+      "hensachi": 44.3,
+      "rank": 26
     },
     {
       "appid": 5322990,
@@ -567,8 +613,8 @@
       "shortDescription": "『Tidy Teddy』は、動物ぬいぐるみショップの棚をもう一度いっぱいにする、癒しの整理整頓ゲームです。数千体のぬいぐるみを種類と色ごとに自分のペースで仕分けて、お店にかつての賑わいを取り戻しましょう。",
       "reviewSnippet": "",
       "rawScore": 9,
-      "hensachi": 44.4,
-      "rank": 25
+      "hensachi": 44.3,
+      "rank": 27
     },
     {
       "appid": 4071450,
@@ -589,31 +635,8 @@
       "shortDescription": "悪魔の呪いを受け、回復魔法を奪われた敬虔なシスターとなり、剣による爽快なアクションバトルで死のダンジョンに挑め。多彩な装備、容赦ない罠、そして緊張感あふれる戦闘が待ち受ける。ヤラシーナ街が滅びる前に、闇に隠された真実を暴け。",
       "reviewSnippet": "",
       "rawScore": 9,
-      "hensachi": 44.4,
-      "rank": 26
-    },
-    {
-      "appid": 5020760,
-      "name": "Kitchen Tidy",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020760/34dad74f1f936ddce163055378f27246822e8637/header.jpg?t=1796418806",
-      "discountPercent": 20,
-      "initialPriceCents": 70500,
-      "finalPriceCents": 56400,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5020760/",
-      "genres": [
-        "カジュアル",
-        "インディー",
-        "シミュレーション"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "Kitchen Tidyは、2,000点以上のキッチンアイテムを整理して、それぞれを正しい場所に戻していく、居心地の良い整理整頓シミュレーターです。散らかったキッチンを完璧に整った空間へと変えていく、心地よい達成感を自分のペースで楽しもう。",
-      "reviewSnippet": "",
-      "rawScore": 9,
-      "hensachi": 44.4,
-      "rank": 27
+      "hensachi": 44.3,
+      "rank": 28
     },
     {
       "appid": 2870790,
@@ -637,7 +660,7 @@
       "reviewSnippet": "",
       "rawScore": 6.75,
       "hensachi": 41.6,
-      "rank": 28
+      "rank": 29
     },
     {
       "appid": 4931020,
@@ -660,7 +683,7 @@
       "reviewSnippet": "",
       "rawScore": 6.75,
       "hensachi": 41.6,
-      "rank": 29
+      "rank": 30
     },
     {
       "appid": 5169130,
@@ -683,7 +706,29 @@
       "reviewSnippet": "",
       "rawScore": 6.75,
       "hensachi": 41.6,
-      "rank": 30
+      "rank": 31
+    },
+    {
+      "appid": 5568800,
+      "name": "FayFeather",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568800/4c52ef95df523b786e58b88e0218ba28ab3c22e8/header.jpg?t=1796431017",
+      "discountPercent": 15,
+      "initialPriceCents": 16300,
+      "finalPriceCents": 13800,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5568800/",
+      "genres": [
+        "カジュアル",
+        "インディー"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "本物の野鳥写真で紡ぐ、物語のあるパズルゲーム。カワビタキのシャオホンと一緒に、写真に封じられた鳥たちを救う旅へ。5種類のパズルを解き、中国のさまざまな自然に暮らす鳥たちを知りましょう。ステージをクリアして羽根を集めれば、お気に入りのオリジナル写真を交換・保存することもできます。",
+      "reviewSnippet": "",
+      "rawScore": 6.75,
+      "hensachi": 41.6,
+      "rank": 32
     },
     {
       "appid": 4937730,
@@ -707,30 +752,30 @@
       "reviewSnippet": "",
       "rawScore": 6.75,
       "hensachi": 41.6,
-      "rank": 31
+      "rank": 33
     },
     {
-      "appid": 1752080,
-      "name": "HUNGER",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
+      "appid": 5553910,
+      "name": "ExcessiveFirepower",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553910/e8d194587383915fd558171e33dbcc01c4dda010/header.jpg?t=1796461687",
       "discountPercent": 10,
-      "initialPriceCents": 498000,
-      "finalPriceCents": 448200,
+      "initialPriceCents": 115000,
+      "finalPriceCents": 103500,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/1752080/",
+      "storeUrl": "https://store.steampowered.com/app/5553910/",
       "genres": [
-        "アクション",
-        "RPG",
-        "早期アクセス"
+        "カジュアル",
+        "インディー",
+        "ストラテジー"
       ],
-      "supportsJapanese": false,
+      "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "『HUNGER』はPvPvEの一人称視点ホラー脱出シューティング・スラッシャーゲームで、RPG要素も含まれている。バクテリウムの禍害に苦しむナポレオン時代のヨーロッパを生き延びろ。好きなサバイバーを選び、冒険、探索、調達、戦闘を通して勝利をつかめ。",
+      "shortDescription": "たった一つのコアから、重武装の宇宙要塞を築こう。砲座を増やし、ミサイル、ドローン、レーザー、巨大な飛刃を次々に投入。敵艦を強化して報酬を増やし、旗艦に挑戦。恒久強化を引き継いで再建し、戦場を埋め尽くす火力を手に入れよう！",
       "reviewSnippet": "",
       "rawScore": 4.5,
-      "hensachi": 38.9,
-      "rank": 32
+      "hensachi": 38.8,
+      "rank": 34
     },
     {
       "appid": 4459420,
@@ -752,8 +797,8 @@
       "shortDescription": "平凡な学生・紅音梨歩は、平穏な学園生活を送っていた。しかしある突然の事件をきっかけに、魔王の陰謀に巻き込まれ、強大な力を宿した魔法少女「月紅神姫コーネリア」へと覚醒する。 学園生活での様々な出来事や成長の選択を重ね、最終的に魔王の野望を打ち砕き、世界に安寧を取り戻す。",
       "reviewSnippet": "",
       "rawScore": 4.5,
-      "hensachi": 38.9,
-      "rank": 33
+      "hensachi": 38.8,
+      "rank": 35
     },
     {
       "appid": 5251600,
@@ -775,73 +820,8 @@
       "shortDescription": "魚市場はひとりで、水族館はひとりでも最大4人のオンライン協力プレイでも。床の生き物をすくい、仲間のもとへ台車で運び、それぞれの水槽に投げ入れる一人称視点の物理アクションゲームです。",
       "reviewSnippet": "",
       "rawScore": 4.5,
-      "hensachi": 38.9,
-      "rank": 34
-    },
-    {
-      "appid": 4264060,
-      "name": "Town of Tinysville",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264060/392e49219b662ca1f823f826944a101de54dfa1c/header.jpg?t=1796424517",
-      "discountPercent": 10,
-      "initialPriceCents": 135000,
-      "finalPriceCents": 121500,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/4264060/",
-      "genres": [
-        "ストラテジー"
-      ],
-      "supportsJapanese": false,
-      "releaseYear": 2026,
-      "shortDescription": "Town of Tinysville is a deck building roguelike set on tiny maps with huge stakes. Strategically place buildings, grow your deck, and master powerful synergies. Enhance your run using unique chance cards, landmarks, and powerful laws that permanently affect your town.",
-      "reviewSnippet": "",
-      "rawScore": 4.5,
-      "hensachi": 38.9,
-      "rank": 35
-    },
-    {
-      "appid": 5518660,
-      "name": "Brownie Clicker",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518660/43fff0caacd545adcb709c238ae36150378b7511/header.jpg?t=1796427435",
-      "discountPercent": 10,
-      "initialPriceCents": 98500,
-      "finalPriceCents": 88600,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5518660/",
-      "genres": [
-        "カジュアル",
-        "インディー",
-        "シミュレーション"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "手作りクッキーより手作りブラウニーが好きな人は、4人に3人。Brownie Clickerには、ただの「クリッカー」とは思えないほどの、大きな影響を持つ選択、奥深さ、そして手作りの温かさが詰まっています。生産、世界中への配送、マーケティング、ほかにもたくさん！",
-      "reviewSnippet": "",
-      "rawScore": 4.5,
-      "hensachi": 38.9,
+      "hensachi": 38.8,
       "rank": 36
-    },
-    {
-      "appid": 4799980,
-      "name": "Krampus",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799980/9cec0948aae09fda6a8bad74e62c8f7fdd7c2f0d/header.jpg?t=1796421855",
-      "discountPercent": 10,
-      "initialPriceCents": 70500,
-      "finalPriceCents": 63400,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/4799980/",
-      "genres": [
-        "アドベンチャー"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "『Krampus』は、あなたと友達が鍵のかかった屋敷から脱出する協力型ホラーゲームです。パズルを解き、暗い部屋を探索し、Krampusに捕まらないようにしましょう。",
-      "reviewSnippet": "",
-      "rawScore": 4.5,
-      "hensachi": 38.9,
-      "rank": 37
     }
   ]
 }
