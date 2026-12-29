@@ -1,55 +1,9 @@
 {
-  "fetchedAt": "2026-12-29T01:25:47.229Z",
+  "fetchedAt": "2026-12-29T14:21:34.399Z",
   "currency": "JPY",
-  "count": 48,
-  "averageDiscount": 37,
+  "count": 47,
+  "averageDiscount": 33.3,
   "deals": [
-    {
-      "appid": 2909400,
-      "name": "FINAL FANTASY VII REBIRTH",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
-      "discountPercent": 85,
-      "initialPriceCents": 657800,
-      "finalPriceCents": 98600,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/2909400/",
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2025,
-      "shortDescription": "魔晄都市ミッドガルを脱出したクラウドたちは広大な世界に旅立つ。 新たに語られるストーリー、広大な世界での自由な冒険、仲間との絆が深まるバトル―― 『FINAL FANTASY VII REMAKE』から、さらに進化したゲーム体験が再誕する。",
-      "reviewSnippet": "",
-      "rawScore": 38.25,
-      "hensachi": 71.9,
-      "rank": 1
-    },
-    {
-      "appid": 1462040,
-      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1796384219",
-      "discountPercent": 82,
-      "initialPriceCents": 547800,
-      "finalPriceCents": 98600,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/1462040/",
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2022,
-      "shortDescription": "バスターソードを背負う元ソルジャー・クラウドが魔晄都市ミッドガルに降り立つ。 最先端技術が駆使されたグラフィック映像、戦略性と直感的アクションが融合するバトル―― 不朽の名作『FINAL FANTASY VII』の世界が「新たな物語」として生まれ変わる。",
-      "reviewSnippet": "",
-      "rawScore": 36.9,
-      "hensachi": 70.6,
-      "rank": 2
-    },
     {
       "appid": 620,
       "name": "Portal 2",
@@ -70,8 +24,8 @@
       "shortDescription": "Perpetual Testing Initiativeにより、フレンドと協力してプレイできるパズルのデザイン機能が追加されました！",
       "reviewSnippet": "",
       "rawScore": 36,
-      "hensachi": 69.7,
-      "rank": 3
+      "hensachi": 72.7,
+      "rank": 1
     },
     {
       "appid": 489830,
@@ -91,8 +45,8 @@
       "shortDescription": "200以上のGame of the Yearアワードを獲得した『The Elder Scrolls V: Skyrim Special Edition』は、詳細にわたる描写で無限のファンタジーに命を吹き込みます。Special Editionには高い評価を受けた基本ゲームやアドオンに加え、新しい機能が含まれます。",
       "reviewSnippet": "",
       "rawScore": 36,
-      "hensachi": 69.7,
-      "rank": 4
+      "hensachi": 72.7,
+      "rank": 2
     },
     {
       "appid": 1145360,
@@ -116,8 +70,8 @@
       "shortDescription": "死者の国の神に背き、戦いを切り抜けて冥界から脱せよ。『Bastion』、『Transistor』、『Pyre』のクリエイターによるローグライク・ダンジョンアドベンチャー。",
       "reviewSnippet": "",
       "rawScore": 33.75,
-      "hensachi": 67.4,
-      "rank": 5
+      "hensachi": 70.3,
+      "rank": 3
     },
     {
       "appid": 504230,
@@ -140,8 +94,8 @@
       "shortDescription": "心の闇と戦う少女マデリンとともに、セレステ山の頂上を目指せ。気軽に遊べて奥が深い、手に汗握るアクションゲーム。数百におよぶ難関に立ち向かい、聖山の怪しげな秘密を探り、謎に迫れ。",
       "reviewSnippet": "",
       "rawScore": 33.75,
-      "hensachi": 67.4,
-      "rank": 6
+      "hensachi": 70.3,
+      "rank": 4
     },
     {
       "appid": 1091500,
@@ -161,8 +115,8 @@
       "shortDescription": "『サイバーパンク2077』――未来の巨大都市ナイトシティを舞台にしたオープンワールド・アクションアドベンチャーRPG",
       "reviewSnippet": "",
       "rawScore": 31.5,
-      "hensachi": 65.1,
-      "rank": 7
+      "hensachi": 67.9,
+      "rank": 5
     },
     {
       "appid": 322330,
@@ -189,8 +143,8 @@
       "shortDescription": "『Don't Starve Together』は容赦ないサバイバルゲーム、『Don't Starve』がマルチプレイヤーになる、スタンドアローン拡張パックです。",
       "reviewSnippet": "",
       "rawScore": 30.150000000000002,
-      "hensachi": 63.7,
-      "rank": 8
+      "hensachi": 66.4,
+      "rank": 6
     },
     {
       "appid": 292030,
@@ -210,8 +164,8 @@
       "shortDescription": "『ウィッチャー３ ワイルドハント リマスター』――数々のアップグレードと機能を導入し、ダークファンタジーのオープンワールドを舞台とした傑作ロールプレイングゲームを現代向けに刷新。怪物狩りを生業とするウィッチャー、「リヴィアのゲラルト」となり、養女のシリを見つけ出す冒険へと身を投じよう。",
       "reviewSnippet": "",
       "rawScore": 27,
-      "hensachi": 60.5,
-      "rank": 9
+      "hensachi": 63,
+      "rank": 7
     },
     {
       "appid": 814380,
@@ -234,8 +188,8 @@
       "shortDescription": "隻腕の狼、戦国に忍ぶ。 史上最も血なまぐさい時代・戦国を舞台に、孤独な忍びの戦いを描くアクション・アドベンチャー。",
       "reviewSnippet": "",
       "rawScore": 22.5,
-      "hensachi": 56,
-      "rank": 10
+      "hensachi": 58.1,
+      "rank": 8
     },
     {
       "appid": 3240220,
@@ -257,30 +211,8 @@
       "shortDescription": "大ヒットの『グランド・セフト・オートV』と「GTAオンライン」を体験しよう - 新世代用に美麗なグラフィック、短縮されたロード時間、3Dオーディオなどのアップグレード。さらに、「GTAオンライン」プレイヤー用の限定コンテンツなど。",
       "reviewSnippet": "",
       "rawScore": 22.5,
-      "hensachi": 56,
-      "rank": 11
-    },
-    {
-      "appid": 4095500,
-      "name": "Menacetide",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4095500/da8855f879779242e135f0caed65696a241726c8/header.jpg?t=1798507090",
-      "discountPercent": 50,
-      "initialPriceCents": 58000,
-      "finalPriceCents": 29000,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/4095500/",
-      "genres": [
-        "アクション",
-        "インディー"
-      ],
-      "supportsJapanese": false,
-      "releaseYear": 2026,
-      "shortDescription": "Menacetide is a top-down sci-fi shooter where every second counts and every upgrade could mean the difference between extinction and survival. Dodge, destroy, and dominate as you unravel the mysterious forces behind a tide of chaos.",
-      "reviewSnippet": "",
-      "rawScore": 22.5,
-      "hensachi": 56,
-      "rank": 12
+      "hensachi": 58.1,
+      "rank": 9
     },
     {
       "appid": 367520,
@@ -304,8 +236,8 @@
       "shortDescription": "英雄とムシたちによって築かれた広大な王国の廃墟を冒険し、自らの道を切り開きましょう！　伝統的な手描きスタイルによって生み出された2D世界の中で、曲がりくねった洞穴や、汚染された生物、それに友好的でちょっと変わったムシたちがあなたを待っています。",
       "reviewSnippet": "",
       "rawScore": 22.5,
-      "hensachi": 56,
-      "rank": 13
+      "hensachi": 58.1,
+      "rank": 10
     },
     {
       "appid": 105600,
@@ -330,8 +262,8 @@
       "shortDescription": "掘って、戦って、探検して、作ろう! 出来ないことは一切無いアクション満載のアドベンチャーゲーム。 4本パックも発売中!",
       "reviewSnippet": "",
       "rawScore": 22.5,
-      "hensachi": 56,
-      "rank": 14
+      "hensachi": 58.1,
+      "rank": 11
     },
     {
       "appid": 588650,
@@ -355,74 +287,75 @@
       "shortDescription": "『Dead Cells』は、ローグライトとメトロイドヴァニアにインスピレーションを得たアクションプラットフォーマー。プレイヤーは、無秩序に広がり絶えず変化する城を探索することになる…むろん2Dのソウルライクな戦闘で戦って、番人を通過することができたらの話だが。チェックポイントなし。殺して、死んで、学ぶ。その繰り返しだ",
       "reviewSnippet": "",
       "rawScore": 22.5,
-      "hensachi": 56,
-      "rank": 15
+      "hensachi": 58.1,
+      "rank": 12
     },
     {
-      "appid": 5308370,
-      "name": "EVERYONE SAYS B",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308370/77ca3bf2d965db458eed96adc47b8de7b6bd6135/header.jpg?t=1798493979",
+      "appid": 5737160,
+      "name": "Cyborgnator",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5737160/b78dc413e96b7f896302b66931d49a99e34846e8/header.jpg?t=1798528323",
       "discountPercent": 40,
-      "initialPriceCents": 14000,
-      "finalPriceCents": 8400,
+      "initialPriceCents": 56000,
+      "finalPriceCents": 33600,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5308370/",
+      "storeUrl": "https://store.steampowered.com/app/5737160/",
       "genres": [
+        "アクション",
         "アドベンチャー",
-        "インディー"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "一台のスマートフォン、食い違う記憶、そして大学が隠した秘密。部屋を捜索し、証拠を比較し、このサイコロジカル・スリラーで誰を信じるかを選べ。一人でプレイするか、友人を集めてスマートフォンで投票し、共に物語を紡ごう。",
-      "reviewSnippet": "",
-      "rawScore": 18,
-      "hensachi": 51.4,
-      "rank": 16
-    },
-    {
-      "appid": 5586780,
-      "name": "Penguin Shop",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586780/56b4186cd3b2764fae7dedfac608f06c2e6ae9d0/header.jpg?t=1798481063",
-      "discountPercent": 40,
-      "initialPriceCents": 49100,
-      "finalPriceCents": 29400,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5586780/",
-      "genres": [
-        "カジュアル",
-        "インディー"
+        "カジュアル"
       ],
       "supportsJapanese": false,
       "releaseYear": 2026,
-      "shortDescription": "4,000 toy penguins have poured across the shop floor, and every one belongs on a shelf. Walk the aisles, match each design to its row, earn upgrades, and turn a spectacular mess into a perfectly tidy toy shop at your own pace.",
+      "shortDescription": "Third person arena sci-fi shooter game. Player control cyborgnator robot in this shooter game. Mission to defeat 9 different bosses in 9 different arenas",
       "reviewSnippet": "",
       "rawScore": 18,
-      "hensachi": 51.4,
-      "rank": 17
+      "hensachi": 53.3,
+      "rank": 13
     },
     {
-      "appid": 5415010,
-      "name": "Cobblekin",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5415010/896488997398578224aefe9a2a913e47a2283841/header.jpg?t=1798476856",
+      "appid": 5698920,
+      "name": "Violent Proposition",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698920/25b86a69ab42eec7ea7596bd6d8e7110583246a4/header.jpg?t=1798527772",
       "discountPercent": 40,
-      "initialPriceCents": 115000,
-      "finalPriceCents": 69000,
+      "initialPriceCents": 125000,
+      "finalPriceCents": 75000,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5415010/",
+      "storeUrl": "https://store.steampowered.com/app/5698920/",
       "genres": [
-        "シミュレーション",
-        "ストラテジー"
+        "アクション"
+      ],
+      "supportsJapanese": false,
+      "releaseYear": 2026,
+      "shortDescription": "History’s greatest mathematicians settle their differences with fists. Newton, Gauss, Noether, Turing and friends trade combos and crushing finishers drawn from their discoveries, answer trivia between bouts, and face the machines their genius made possible. Show your work. Then break their jaw.",
+      "reviewSnippet": "",
+      "rawScore": 18,
+      "hensachi": 53.3,
+      "rank": 14
+    },
+    {
+      "appid": 5771360,
+      "name": "Seam of the Abyss",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771360/c8843c863d8354f1ceb03ddf4e00c48fc3097865/header.jpg?t=1798516350",
+      "discountPercent": 40,
+      "initialPriceCents": 140000,
+      "finalPriceCents": 84000,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5771360/",
+      "genres": [
+        "アクション",
+        "インディー",
+        "RPG"
       ],
       "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "小さな村人たちがせっせと働く、ほのぼの村づくりゲーム。森の中の小さなテント村を、壁に囲まれた町へと育てましょう。乾季に備えて水をたくわえ、オークが来たら追い返しましょう。",
+      "shortDescription": "地下へ40階、天空へ60階。二つの塔をひとりでも、仲間とでも攻略できる見下ろし型アクションRPG。狼の霊と共に戦い、敵の群れに雷を落とす。系統を越えて、自分だけの戦い方を編み出そう。育てたキャラクターでフレンドのワールドに参加したり、自分で専用サーバーを立てたりすることもできる。",
       "reviewSnippet": "",
       "rawScore": 18,
-      "hensachi": 51.4,
-      "rank": 18
+      "hensachi": 53.3,
+      "rank": 15
     },
     {
       "appid": 413150,
@@ -444,30 +377,8 @@
       "shortDescription": "「スターデュー バレー」で、プレイヤーは祖父から古い農場を受け継ぎます。使い古された道具と少しのお金を手に、新たな生活を始めましょう。自給自足の生活で生き抜く術を学び、草木の生い茂る土地を繁栄させることができるか、腕の見せ所です。",
       "reviewSnippet": "",
       "rawScore": 18,
-      "hensachi": 51.4,
-      "rank": 19
-    },
-    {
-      "appid": 5073470,
-      "name": "Tactical Tile Breaker Incremental",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073470/732ca7c40bac61fc4a241c829ef05dde3643508a/header.jpg?t=1798486376",
-      "discountPercent": 38,
-      "initialPriceCents": 93400,
-      "finalPriceCents": 57800,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5073470/",
-      "genres": [
-        "カジュアル",
-        "インディー"
-      ],
-      "supportsJapanese": false,
-      "releaseYear": 2026,
-      "shortDescription": "A synthwave neon space tile‑breaker. Hit the ball. Stack Power Ups at the right moments to clear the screen in the fastest time. Or just chill and space out to the synthwave soundtrack beats.",
-      "reviewSnippet": "",
-      "rawScore": 17.1,
-      "hensachi": 50.5,
-      "rank": 20
+      "hensachi": 53.3,
+      "rank": 16
     },
     {
       "appid": 1245620,
@@ -489,8 +400,8 @@
       "shortDescription": "本作は、本格的なダークファンタジーの世界を舞台にしたアクションRPGタイトルです。 広大なフィールドとダンジョン探索による未知の発見。立ちはだかる困難と、それを乗り越えた時の達成感。そして、登場人物たちの思惑が交錯する群像劇をお楽しみいただけます。",
       "reviewSnippet": "",
       "rawScore": 15.75,
-      "hensachi": 49.1,
-      "rank": 21
+      "hensachi": 50.8,
+      "rank": 17
     },
     {
       "appid": 1086940,
@@ -512,8 +423,8 @@
       "shortDescription": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
       "reviewSnippet": "",
       "rawScore": 15.75,
-      "hensachi": 49.1,
-      "rank": 22
+      "hensachi": 50.8,
+      "rank": 18
     },
     {
       "appid": 3357650,
@@ -534,8 +445,8 @@
       "shortDescription": "『プラグマタ』はカプコンが贈る完全新作タイトル。 パズルとアクションが融合した、新感覚のSFアクションアドベンチャーです。月で遭難した調査員&quot;ヒュー&quot;と、アンドロイドの少女&quot;ディアナ&quot;。AIに支配された近未来の月面世界を舞台に、二人は互いの力を頼りに地球への帰還を目指します。",
       "reviewSnippet": "",
       "rawScore": 15.3,
-      "hensachi": 48.6,
-      "rank": 23
+      "hensachi": 50.3,
+      "rank": 19
     },
     {
       "appid": 346110,
@@ -560,8 +471,55 @@
       "shortDescription": "Stranded on the shores of a mysterious island, you must learn to survive. Use your cunning to kill or tame the primeval creatures roaming the land, and encounter other players to survive, dominate... and escape!",
       "reviewSnippet": "",
       "rawScore": 15.3,
-      "hensachi": 48.6,
-      "rank": 24
+      "hensachi": 50.3,
+      "rank": 20
+    },
+    {
+      "appid": 648800,
+      "name": "Raft",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
+      "discountPercent": 33,
+      "initialPriceCents": 260000,
+      "finalPriceCents": 174200,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/648800/",
+      "genres": [
+        "サバイバル",
+        "アドベンチャー",
+        "インディー",
+        "シミュレーション"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2022,
+      "shortDescription": "Raft™ throws you and your friends into an epic oceanic adventure! Alone or together, players battle to survive a perilous voyage across a vast sea! Gather debris, scavenge reefs and build your own floating home, but be wary of the man-eating sharks!",
+      "reviewSnippet": "",
+      "rawScore": 14.85,
+      "hensachi": 49.8,
+      "rank": 21
+    },
+    {
+      "appid": 5792500,
+      "name": "Escalation: Storm the Fort",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792500/4e180ae3c8f2620f30ebd467812a43e4b44124e1/header.jpg?t=1798538266",
+      "discountPercent": 33,
+      "initialPriceCents": 140000,
+      "finalPriceCents": 93800,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5792500/",
+      "genres": [
+        "アクション",
+        "インディー",
+        "ストラテジー"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "A co-op first-person shooter for 1–6 players. Hold a desert fort against escalating militia waves, then drive out between waves to raid enemy camps, free gunmen to fight for you and haul home the ammo and building material that keep your walls standing. No shop: everything you use, you took.",
+      "reviewSnippet": "",
+      "rawScore": 14.85,
+      "hensachi": 49.8,
+      "rank": 22
     },
     {
       "appid": 2288340,
@@ -581,34 +539,13 @@
       "shortDescription": "空を自由自在に飛び回る爽快感、自身の状況判断で次々と敵を撃破する快感、難局を打破し英雄となる達成感を味わうドラマティックフライトシューティング。最高峰の空・自然・都市のグラフィックと没入感の高いシネマ表現によって体感する、本物のエースパイロットとなる物語。",
       "reviewSnippet": "",
       "rawScore": 13.5,
-      "hensachi": 46.8,
-      "rank": 25
-    },
-    {
-      "appid": 4435490,
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/47d9fe2f127eda61898acdefbfa8907503ac3c7a/header_japanese.jpg?t=1797360964",
-      "discountPercent": 30,
-      "initialPriceCents": 980000,
-      "finalPriceCents": 686000,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/4435490/",
-      "genres": [
-        "アクション"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "「Call of Duty®: Modern Warfare® 4」では、朝鮮半島で戦争が勃発。北朝鮮が大規模侵攻に踏み切り、世界情勢を揺るがす脅威が広がっていく。",
-      "reviewSnippet": "",
-      "rawScore": 13.5,
-      "hensachi": 46.8,
-      "rank": 26
+      "hensachi": 48.4,
+      "rank": 23
     },
     {
       "appid": 1623730,
       "name": "Palworld / パルワールド",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1797307552",
       "discountPercent": 30,
       "initialPriceCents": 340000,
       "finalPriceCents": 238000,
@@ -627,8 +564,8 @@
       "shortDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
       "reviewSnippet": "",
       "rawScore": 13.5,
-      "hensachi": 46.8,
-      "rank": 27
+      "hensachi": 48.4,
+      "rank": 24
     },
     {
       "appid": 2358720,
@@ -652,8 +589,8 @@
       "shortDescription": "『黒神話：悟空』は中国神話を背景にしたアクションRPGゲームです。プレイヤーは「天命人」と呼ばれるキャラクターとなり、古い伝説に隠された真相を究明するため、険しくも不思議な西遊の旅路を辿ります。",
       "reviewSnippet": "",
       "rawScore": 13.5,
-      "hensachi": 46.8,
-      "rank": 28
+      "hensachi": 48.4,
+      "rank": 25
     },
     {
       "appid": 3932890,
@@ -676,30 +613,8 @@
       "shortDescription": "『Escape from Tarkov』は、レイド毎にリスクを伴う、ハードコアな一人称のエクストラクションシューティングゲームです。プレイヤーやAIと戦い、アイテムを収集し、生還するのです。リアルな戦闘、武器のカスタマイズ、サバイバル、取引、そしてクラフトによってこの過酷なオンライン体験を作り上げています。",
       "reviewSnippet": "",
       "rawScore": 11.25,
-      "hensachi": 44.5,
-      "rank": 29
-    },
-    {
-      "appid": 5521920,
-      "name": "Sift Happens: Idle Beach Treasure",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521920/08ae301c4d14a84d05bb776c228001e2d437b4ab/header.jpg?t=1798481565",
-      "discountPercent": 25,
-      "initialPriceCents": 49000,
-      "finalPriceCents": 36700,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5521920/",
-      "genres": [
-        "カジュアル",
-        "インディー"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "ふるいひとつで始めて、カニを8匹仲間にしよう！のんびり遊べるこのゲームでは、ビーチのゴミを拾いながら砂に埋もれたお宝を探し、コンボで稼ぎを増やしていく。ふるいを強化して、20人のキャラクターに出会おう。ところで、浜辺にドラゴンの卵を投げたのはだれ？",
-      "reviewSnippet": "",
-      "rawScore": 11.25,
-      "hensachi": 44.5,
-      "rank": 30
+      "hensachi": 45.9,
+      "rank": 26
     },
     {
       "appid": 2246340,
@@ -721,8 +636,32 @@
       "shortDescription": "荒々しく獰猛な自然が、襲い来る。 刻一刻とダイナミックにその姿を変貌させるフィールド。二面性をもつ世界に生きる、モンスターと人々の物語。 進化したハンティングアクションと、途切れることのない没入感を追求した究極の狩猟体験が、あなたを待っている。",
       "reviewSnippet": "",
       "rawScore": 11.25,
-      "hensachi": 44.5,
-      "rank": 31
+      "hensachi": 45.9,
+      "rank": 27
+    },
+    {
+      "appid": 4074400,
+      "name": "Ekoman",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074400/841bfcff63253c60e091fd656ddb7e88a4560773/header.jpg?t=1798517283",
+      "discountPercent": 25,
+      "initialPriceCents": 170000,
+      "finalPriceCents": 127500,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/4074400/",
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "カジュアル",
+        "インディー"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "エコマンの目には、ウソをついた人間がゾンビに見える。しかも、見えるのは彼だけ。リンゴを買うだけで大乱闘が始まる三人称視点のアクションコメディ。飛んでくる皿をかわし、バットを手にした店主に立ち向かおう。全27ミッションで金の流れを追え。",
+      "reviewSnippet": "",
+      "rawScore": 11.25,
+      "hensachi": 45.9,
+      "rank": 28
     },
     {
       "appid": 2868840,
@@ -744,120 +683,143 @@
       "shortDescription": "あの象徴的なデッキ構築型ローグライクが帰ってきた。Slay the Spire 2をプレイして、ユニークなデッキを構築し、奇怪な生物たちと出会い、圧倒的な力を秘めたレリックを発見しよう！",
       "reviewSnippet": "",
       "rawScore": 9,
-      "hensachi": 42.2,
-      "rank": 32
+      "hensachi": 43.5,
+      "rank": 29
     },
     {
-      "appid": 5770110,
-      "name": "GameClip Lab: Video Tagging Software",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770110/a47cbbc01308c8a58a1ac4b6cc05f48eb9d9e70a/header.jpg?t=1798484414",
+      "appid": 4560870,
+      "name": "ガッチャ！サバイバー",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/a1e34a7495bf0c554ece0462671cabde8679dc98/header_japanese.jpg?t=1798509068",
       "discountPercent": 20,
-      "initialPriceCents": 98500,
-      "finalPriceCents": 78800,
+      "initialPriceCents": 125000,
+      "finalPriceCents": 100000,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5770110/",
+      "storeUrl": "https://store.steampowered.com/app/4560870/",
       "genres": [
-        "インディー",
-        "ユーティリティ",
-        "ビデオ制作"
-      ],
-      "supportsJapanese": false,
-      "releaseYear": 2026,
-      "shortDescription": "GameClip Lab is video tagging software for game clips. Create custom tags for funny moments and highlights, then search by tag to find any clip instantly. Trim, split, and merge clips with the built-in player and editing tools. No AI is used to tag your clips, and your videos never leave your PC.",
-      "reviewSnippet": "",
-      "rawScore": 9,
-      "hensachi": 42.2,
-      "rank": 33
-    },
-    {
-      "appid": 5711790,
-      "name": "1914 POWERS IN UPHEAVAL",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711790/ff942c4aadff38964e21552a802bc72396849c4d/header.jpg?t=1798481659",
-      "discountPercent": 20,
-      "initialPriceCents": 210000,
-      "finalPriceCents": 168000,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5711790/",
-      "genres": [
-        "アクション",
-        "インディー",
-        "シミュレーション",
-        "ストラテジー"
+        "アクション"
       ],
       "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "第一次世界大戦において、大国を率いて戦いを繰り広げよう！生き生きとした3Dマップ上で、陸軍、海軍、そして初期の航空部隊を指揮し、戦時経済を築き上げ、同盟を結ぼう。あらゆる決断が歴史を変える可能性がある。",
+      "shortDescription": "弾を吸収して戦うローグライクアクション。 光と闇を切り替え、弾をエネルギーに変えてバーストで一掃！ スキル×ビルド構築で、迫りくる弾幕を突破せよ。",
       "reviewSnippet": "",
       "rawScore": 9,
-      "hensachi": 42.2,
-      "rank": 34
+      "hensachi": 43.5,
+      "rank": 30
     },
     {
-      "appid": 3650270,
-      "name": "Trade Up",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3650270/4a194a06848af74450a08365a7f96c1039eeea5c/header.jpg?t=1798482292",
-      "discountPercent": 20,
-      "initialPriceCents": 58000,
-      "finalPriceCents": 46400,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/3650270/",
-      "genres": [
-        "カジュアル",
-        "インディー",
-        "シミュレーション"
-      ],
-      "supportsJapanese": false,
-      "releaseYear": 2026,
-      "shortDescription": "Transform a lifeless asteroid into a thriving planet, then defend it through 130 increasingly dangerous waves! Build towers, defeat cosmic bosses, and unlock permanent upgrades after every run.",
-      "reviewSnippet": "",
-      "rawScore": 9,
-      "hensachi": 42.2,
-      "rank": 35
-    },
-    {
-      "appid": 5782260,
-      "name": "Ghostly Laundry",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782260/cac15b310c69618a105a7e1b09763fe1fbef51b2/header.jpg?t=1798481326",
-      "discountPercent": 20,
-      "initialPriceCents": 35100,
-      "finalPriceCents": 28000,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5782260/",
-      "genres": [
-        "カジュアル"
-      ],
-      "supportsJapanese": false,
-      "releaseYear": 2026,
-      "shortDescription": "Open your very own laundromat for lovable ghosts! Whip up custom detergents and get stubborn stains out of favorite clothes. Add new washers and dryers, upgrade your machines, and turn your little laundromat into the coziest spot in town!",
-      "reviewSnippet": "",
-      "rawScore": 9,
-      "hensachi": 42.2,
-      "rank": 36
-    },
-    {
-      "appid": 5771220,
-      "name": "Gravity Overdrive",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771220/1e63d305fa7fe0abbbb279d0d0ead188f6d6b4c9/header.jpg?t=1798477499",
+      "appid": 5811290,
+      "name": "Royal RPS Duel",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811290/34611b282d16c06946af99066f8825922aa7e108/header.jpg?t=1798542391",
       "discountPercent": 20,
       "initialPriceCents": 84500,
       "finalPriceCents": 67600,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5771220/",
+      "storeUrl": "https://store.steampowered.com/app/5811290/",
       "genres": [
-        "レース"
+        "カジュアル",
+        "インディー"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "Play rock-paper-scissors as a king, knight or commoner. Bluff with skill cards, but a gust might steal your best one. Flip the table to cross swords or play Gomoku. Knocked out? Haunt your friends.",
+      "reviewSnippet": "",
+      "rawScore": 9,
+      "hensachi": 43.5,
+      "rank": 31
+    },
+    {
+      "appid": 5707940,
+      "name": "HOMELEY",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707940/58511846f8070e46e144cfd533ec25725f3ae2ea/header.jpg?t=1798534407",
+      "discountPercent": 20,
+      "initialPriceCents": 125000,
+      "finalPriceCents": 100000,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5707940/",
+      "genres": [
+        "カジュアル",
+        "インディー",
+        "シミュレーション"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "掃除やリフォームをして、居心地の良い家を作り上げよう。『Homely』では、ほこりまみれで忘れ去られた部屋を、自分のペースで温かみのある住まいへと変えていくことができます。",
+      "reviewSnippet": "",
+      "rawScore": 9,
+      "hensachi": 43.5,
+      "rank": 32
+    },
+    {
+      "appid": 5815950,
+      "name": "From Rags to Riches",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815950/05e55501946689f62b29151020a4ae58947eefe0/header.jpg?t=1798531458",
+      "discountPercent": 20,
+      "initialPriceCents": 28000,
+      "finalPriceCents": 22400,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5815950/",
+      "genres": [
+        "アドベンチャー",
+        "カジュアル",
+        "インディー"
       ],
       "supportsJapanese": false,
       "releaseYear": 2026,
-      "shortDescription": "Disclaimer: AI used. A neon arcade racer where one button flips gravity. Hold to hit the ceiling, release to drop back down, and keep your speed through 100 levels across 10 universes. Pick your ball, master every element, build your own levels and chase the top spot on the online leaderboards.",
+      "shortDescription": "You used to have it all. Now you only have an old cardboard box and a burning desire to get your life back. Match trash in threes, fish sandwiches out of dumpsters, and fight your way from the junkyard straight to the CEO's chair. Dorm life, cats, and a mortgage included.",
       "reviewSnippet": "",
       "rawScore": 9,
-      "hensachi": 42.2,
-      "rank": 37
+      "hensachi": 43.5,
+      "rank": 33
+    },
+    {
+      "appid": 5797610,
+      "name": "放置三国志",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797610/4bd6298c90928f68118b5002f2c5ef6a32958c6b/header.jpg?t=1798531375",
+      "discountPercent": 20,
+      "initialPriceCents": 84500,
+      "finalPriceCents": 67600,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5797610/",
+      "genres": [
+        "インディー",
+        "RPG",
+        "ストラテジー"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "『放置三国志』は、三国志を舞台とした完全シングルプレイの戦略型放置ハクスラゲームです。黄巾の乱から五丈原の戦いまで、史実に基づく全10章の戦役に挑み、22人の三国志の名将を集め、主将5人と援軍2人による「偃月陣」を編成しましょう。暗金級の神兵を鍛造・覚醒させ、名馬を育成し、美女たちとの絆を深めながら、無限の試練塔や周回転生によるさらなる成長に挑戦！バックグラウンドでの完全自動戦闘に対応し、オフライン中も大量の資源を獲得できます。いつでも気軽にゲームを開き、装備ビルドや戦略的な陣形編成、敵をなぎ倒す爽快な無双アクションを楽しめます！",
+      "reviewSnippet": "",
+      "rawScore": 9,
+      "hensachi": 43.5,
+      "rank": 34
+    },
+    {
+      "appid": 5806490,
+      "name": "Santa Needs You!",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806490/76f9287e52c5c0b3ed29110923d86b3cb8d70761/header.jpg?t=1798522225",
+      "discountPercent": 20,
+      "initialPriceCents": 84500,
+      "finalPriceCents": 67600,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5806490/",
+      "genres": [
+        "カジュアル",
+        "インディー",
+        "シミュレーション"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "エルフたちがサボってしまったせいで、サンタさんが困っています。今はクリスマスイブだというのに、100,000個ものプレゼントがまだラッピングされていません！包装紙を切り、折り、テープで留め、リボンをかけて蝶結びをしたら、サンタさんのソリに積み込みましょう。ソロプレイはもちろん、最大4人でのオンライン協力プレイも可能です。",
+      "reviewSnippet": "",
+      "rawScore": 9,
+      "hensachi": 43.5,
+      "rank": 35
     },
     {
       "appid": 294100,
@@ -880,86 +842,19 @@
       "shortDescription": "知性のあるAIストーリーテラーによって織りなされるSFコロニーシミュレーションゲームです。人の性格、自然環境、銃撃戦、近接戦、気候、バイオーム、外交、対人関係、芸術、医学、貿易などをシミュレートし、ストーリーを生成します。",
       "reviewSnippet": "",
       "rawScore": 9,
-      "hensachi": 42.2,
-      "rank": 38
+      "hensachi": 43.5,
+      "rank": 36
     },
     {
-      "appid": 5117530,
-      "name": "Look-Book-Worm!",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117530/c7d33bc9cd4b689bfaa707eb6c6e2bf518ff32b3/header.jpg?t=1798484778",
-      "discountPercent": 15,
-      "initialPriceCents": 39500,
-      "finalPriceCents": 33500,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5117530/",
-      "genres": [
-        "カジュアル",
-        "インディー"
-      ],
-      "supportsJapanese": false,
-      "releaseYear": 2026,
-      "shortDescription": "Look-Book-Worm! は、チーム対チームで戦う協力型ゲームです。プレイヤーは2つのチーム、モグラとミミズに分かれます。それぞれのチームは、さまざまなタスクをこなして自分たちのスコアゲージを伸ばすことを目指します。舞台は図書館です。",
-      "reviewSnippet": "",
-      "rawScore": 6.75,
-      "hensachi": 40,
-      "rank": 39
-    },
-    {
-      "appid": 5652780,
-      "name": "A Game About Stealing RAM",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652780/aa0a5086d491e2fc4b03de5595b0a62ed9087fa0/header.jpg?t=1798480129",
-      "discountPercent": 15,
-      "initialPriceCents": 98500,
-      "finalPriceCents": 83700,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5652780/",
-      "genres": [
-        "カジュアル",
-        "インディー",
-        "シミュレーション",
-        "ストラテジー"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "Steer a hungry little robot through a field of gadgets and eat their RAM. Pop phones, chew through servers, rob the RAM MART, drain rival AIs and grow from a speck into something that snacks on space stations. A short, juicy incremental game you can finish in an evening.",
-      "reviewSnippet": "",
-      "rawScore": 6.75,
-      "hensachi": 40,
-      "rank": 40
-    },
-    {
-      "appid": 5798500,
-      "name": "Fab Spool",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5798500/1ea115f992a5d357ea11e98b86ac49084e1023bf/header.jpg?t=1798491090",
+      "appid": 5695060,
+      "name": "No More BzZz",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695060/8f7701faee2a8449ca20b2862a5a132bf2777a46/header.jpg?t=1798541644",
       "discountPercent": 15,
       "initialPriceCents": 125000,
       "finalPriceCents": 106200,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5798500/",
-      "genres": [
-        "シミュレーション"
-      ],
-      "supportsJapanese": true,
-      "releaseYear": 2026,
-      "shortDescription": "1〜8人で遊べる、まったりスチームパンクな協力型工場ゲーム。敷地を埋め尽くす1000万枚のカラフルな布を、手やハンドクリーナー、ロボット掃除機、蒸気ショベルで集めよう。集めた布は自分で組んだ工場ラインで洗って乾かし、裂いて紡いで、スプールにして箱詰めだ。",
-      "reviewSnippet": "",
-      "rawScore": 6.75,
-      "hensachi": 40,
-      "rank": 41
-    },
-    {
-      "appid": 5768690,
-      "name": "Medieval Idle Prayer",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768690/1fa4faf8d613b36f38c145b12bf87941a23220ca/header.jpg?t=1798479663",
-      "discountPercent": 15,
-      "initialPriceCents": 84500,
-      "finalPriceCents": 71800,
-      "reviewPositiveRate": 0,
-      "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/5768690/",
+      "storeUrl": "https://store.steampowered.com/app/5695060/",
       "genres": [
         "カジュアル",
         "インディー",
@@ -967,55 +862,54 @@
       ],
       "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "奇妙な中世ミームが好き？ 意味不明なことばかりで混沌が支配する、狂った中世を舞台にした放置ゲームへようこそ！ 神様は休暇中。人類は火あぶり、疫病、戦争、そして想像できるあらゆる災難に自力で立ち向かうしかない！",
+      "shortDescription": "たった1匹の蚊に眠りを奪われた。残りの110兆匹には、きっちり落とし前をつけてもらおう。最初は素手で蚊を叩き、やがてはトンデモ兵器で大群を吹き飛ばし、全自動の殺虫トラップを組み上げる。1～4人で遊べる一人称視点のインクリメンタルゲームで、地球上の蚊を1匹残らず駆除しよう。",
       "reviewSnippet": "",
       "rawScore": 6.75,
-      "hensachi": 40,
-      "rank": 42
+      "hensachi": 41.1,
+      "rank": 37
     },
     {
-      "appid": 4896780,
-      "name": "Desktop Cat Clicker",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4896780/db8a2163ce37faea3a7031e5c70953602aeac693/header.jpg?t=1798478792",
+      "appid": 5464180,
+      "name": "Night Study: Korean Ghost Stories",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464180/ee803800f66c840935784568ca67318a7870a833/header.jpg?t=1798546695",
       "discountPercent": 15,
-      "initialPriceCents": 22000,
-      "finalPriceCents": 18700,
+      "initialPriceCents": 98500,
+      "finalPriceCents": 83700,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/4896780/",
+      "storeUrl": "https://store.steampowered.com/app/5464180/",
       "genres": [
-        "カジュアル",
+        "アドベンチャー",
         "インディー"
       ],
       "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "居心地のいいデスクトップゲームが放置系クリッカーと出会ったら？Desktop Cat Clickerでは、ネコたちがデスクトップを歩き回り、仕事中やゲーム中、休憩中にポイントを獲得します。新しいネコを集め、ボーナスを解除し、ネコ帝国を広げましょう。",
+      "shortDescription": "夜間自習中につい眠ってしまった。誰も起こしてくれなかった。目を覚ますと、真っ暗な校舎にひとりきり。正門には鍵がかかっていて、廊下には幽霊たちがいる。韓国の怪談をわずか1.44MBに詰め込んだ一人称ホラー。",
       "reviewSnippet": "",
       "rawScore": 6.75,
-      "hensachi": 40,
-      "rank": 43
+      "hensachi": 41.1,
+      "rank": 38
     },
     {
-      "appid": 2489340,
-      "name": "The One Who Stands Behind",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2489340/header.jpg?t=1798477625",
-      "discountPercent": 15,
-      "initialPriceCents": 70500,
-      "finalPriceCents": 59900,
+      "appid": 3259780,
+      "name": "ファイナルファンタジー レゾナンス",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
+      "discountPercent": 10,
+      "initialPriceCents": 767800,
+      "finalPriceCents": 691000,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/2489340/",
+      "storeUrl": "https://store.steampowered.com/app/3259780/",
       "genres": [
-        "インディー",
-        "ストラテジー"
+        "RPG"
       ],
-      "supportsJapanese": false,
+      "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "You are a God of Destruction. Realize your strength through powerfull card combos and burn your enemies from existence in the unique deckbuilder combined with hex-grid tactics.",
+      "shortDescription": "もし、「ファイナルファンタジー」がドットのまま進化を遂げていたら——。 をコンセプトに新たなドット表現で描かれる、「ファイナルファンタジー」シリーズ最新作。 《クリスタル》を巡る物語、ターン制コマンドバトルやアビリティの付け替えなどシリーズおなじみの要素に加え、豊富なやりこみ要素も数多く収録されている。",
       "reviewSnippet": "",
-      "rawScore": 6.75,
-      "hensachi": 40,
-      "rank": 44
+      "rawScore": 4.5,
+      "hensachi": 38.6,
+      "rank": 39
     },
     {
       "appid": 5274480,
@@ -1038,19 +932,19 @@
       "shortDescription": "弱小球団から、時代を築く名門へ。ドラフト、選手育成、FA、トレード、球場経営を通じて、あなただけのプロ野球史を作る本格球団経営シミュレーション。二刀流への挑戦、無名選手の覚醒、予想外の移籍――毎年、新たなドラマが生まれる。",
       "reviewSnippet": "",
       "rawScore": 4.5,
-      "hensachi": 37.7,
-      "rank": 45
+      "hensachi": 38.6,
+      "rank": 40
     },
     {
-      "appid": 4900680,
-      "name": "CubeRPG",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900680/a0842147ba508d16bc3d659c88394039fbe769eb/header.jpg?t=1798489981",
+      "appid": 5822370,
+      "name": "月夜の旅団",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822370/f2bd8c38dcfbe1d72117cba0bacc3bf53989ff8c/header_japanese.jpg?t=1798550445",
       "discountPercent": 10,
-      "initialPriceCents": 235000,
-      "finalPriceCents": 211500,
+      "initialPriceCents": 42000,
+      "finalPriceCents": 37800,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/4900680/",
+      "storeUrl": "https://store.steampowered.com/app/5822370/",
       "genres": [
         "アクション",
         "アドベンチャー",
@@ -1058,58 +952,148 @@
         "インディー",
         "RPG"
       ],
-      "supportsJapanese": false,
+      "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "A voxel action-RPG grown from a single seed. Play solo or with up to three friends: pick a class, read foes by their color, loot and forge your gear, tame beasts, raid dungeons, and climb the Ascension Tower, where danger only grows the farther you roam.",
+      "shortDescription": "4人の小さな旅団を率いて、月明かりの6つの道を進もう。長押しで戦い、やがて自動で戦う仲間たちを見守りながらマウスでコインをひと掃き。69個の星が並ぶ星図を育て、「月の出」で2倍の強さになって戻り、蒼白い月を打ち倒そう。",
       "reviewSnippet": "",
       "rawScore": 4.5,
-      "hensachi": 37.7,
-      "rank": 46
+      "hensachi": 38.6,
+      "rank": 41
     },
     {
-      "appid": 3660370,
-      "name": "Absorber 2",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/780b1cbc19951e92a1c085d1a1c920d212327125/header.jpg?t=1798485558",
+      "appid": 5796000,
+      "name": "Warlock Arena",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796000/3a69fe69b132bd38b2fd947a4acffa4a2b9489eb/header.jpg?t=1798546129",
       "discountPercent": 10,
-      "initialPriceCents": 65500,
-      "finalPriceCents": 58900,
+      "initialPriceCents": 56000,
+      "finalPriceCents": 50400,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/3660370/",
+      "storeUrl": "https://store.steampowered.com/app/5796000/",
       "genres": [
         "アクション",
-        "RPG"
+        "カジュアル",
+        "インディー"
       ],
       "supportsJapanese": true,
       "releaseYear": 2026,
-      "shortDescription": "Every monster you defeat leaves something behind. Absorb its skills and spells, build your loadout, and watch your hero fight on their own. Fuse pieces in the Merge Laboratory and grow into something no class could ever be. A lighthearted idle auto-battler RPG, the sequel to Absorber.",
+      "shortDescription": "職業を持つ魔法使いたちが、罠だらけのアリーナで押し合う、最大8人の見下ろし型オンラインPvPバトル。16の笑えるクラスから選び、ノックアウトごとに1ポイントを獲得。巨大なスペシャルで友達を溶岩へ吹っ飛ばそう。",
       "reviewSnippet": "",
       "rawScore": 4.5,
-      "hensachi": 37.7,
-      "rank": 47
+      "hensachi": 38.6,
+      "rank": 42
     },
     {
-      "appid": 4568480,
-      "name": "Romance of Fangs: Part 1",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4568480/27510d961a0188d1b9d310b2db19a32d1b9ce77c/header.jpg?t=1798480225",
+      "appid": 5810010,
+      "name": "CIRCLE",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810010/605c96e647d42eb62198b165169c8eaf10b074a3/header.jpg?t=1798536078",
       "discountPercent": 10,
-      "initialPriceCents": 170000,
-      "finalPriceCents": 153000,
+      "initialPriceCents": 14000,
+      "finalPriceCents": 12600,
       "reviewPositiveRate": 0,
       "reviewCount": 0,
-      "storeUrl": "https://store.steampowered.com/app/4568480/",
+      "storeUrl": "https://store.steampowered.com/app/5810010/",
       "genres": [
-        "アドベンチャー",
+        "カジュアル",
+        "インディー"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "星の軌道を調整して、お題の図形を描くリラックスパズル。円の大きさ・速度・回転方向・角度を組み合わせ、ばらばらの線をひとつの形へ。",
+      "reviewSnippet": "",
+      "rawScore": 4.5,
+      "hensachi": 38.6,
+      "rank": 43
+    },
+    {
+      "appid": 5804740,
+      "name": "Dome Sweet Dome",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804740/64e27e640389810c12b593da1c5637b2e5b9910d/header.jpg?t=1798532796",
+      "discountPercent": 10,
+      "initialPriceCents": 84500,
+      "finalPriceCents": 76000,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5804740/",
+      "genres": [
+        "カジュアル",
+        "インディー",
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "北極でいちばん美しいイグルーをみんなで建てよう！氷のブロックを作り、磨いて彫刻し、ベルトコンベアと働き者のペンギンですべてを自動化。合間には雪合戦も。1～4人の極地探検家のための、ほっこりカオスな工場ゲーム。",
+      "reviewSnippet": "",
+      "rawScore": 4.5,
+      "hensachi": 38.6,
+      "rank": 44
+    },
+    {
+      "appid": 5817030,
+      "name": "バス運転ゲーム-浜之台市営バス編-",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817030/b8edcefccaf1af540879ef603d2211ecf87b87bf/header_japanese.jpg?t=1798531659",
+      "discountPercent": 10,
+      "initialPriceCents": 398000,
+      "finalPriceCents": 358200,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5817030/",
+      "genres": [
+        "シミュレーション"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "架空の港町『浜之台』の市営バスを運転するゲーム。停留所の縁石にぴったり寄せて、扉を開けて、お客さまを乗せて、次の停留所を案内する。路線は3系統の上りと下り、運転できるバスは2台。終点まで安全に乗務しましょう。",
+      "reviewSnippet": "",
+      "rawScore": 4.5,
+      "hensachi": 38.6,
+      "rank": 45
+    },
+    {
+      "appid": 5534040,
+      "name": "RESTORE.EXE",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534040/323ca13ca9a07057ed8633efc68e788ed3bc0634/header.jpg?t=1798550924",
+      "discountPercent": 10,
+      "initialPriceCents": 70500,
+      "finalPriceCents": 63400,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5534040/",
+      "genres": [
+        "カジュアル",
+        "インディー",
+        "シミュレーション"
+      ],
+      "supportsJapanese": true,
+      "releaseYear": 2026,
+      "shortDescription": "Run a tiny PC repair shop in a neon-lit city and put shattered photo files back together, block by block. Eight women trust you with their most private memories. Keep their secrets, earn their trust, and see what they choose to share with you. Adults only.",
+      "reviewSnippet": "",
+      "rawScore": 4.5,
+      "hensachi": 38.6,
+      "rank": 46
+    },
+    {
+      "appid": 5117110,
+      "name": "万古仙途",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117110/db1745b886201203d7f29b44ed0810e58b1475c0/header.jpg?t=1798517756",
+      "discountPercent": 10,
+      "initialPriceCents": 53000,
+      "finalPriceCents": 47700,
+      "reviewPositiveRate": 0,
+      "reviewCount": 0,
+      "storeUrl": "https://store.steampowered.com/app/5117110/",
+      "genres": [
         "インディー",
         "RPG"
       ],
       "supportsJapanese": false,
       "releaseYear": 2026,
-      "shortDescription": "Humans and vampires must learn to coexist in harmony... could one vampire save them all? Help Brynn find true romance, navigate ancient traditions, and save the city in this choice-driven narrative adventure.",
+      "shortDescription": "览凡仙迢迢道境，观万灵碌碌浮生。 从练气起步，在修炼、经营、战斗与收集之间建立自己的成长循环；当此世仙途抵达瓶颈，便以重修换取永久仙缘，让下一世走得更远。",
       "reviewSnippet": "",
       "rawScore": 4.5,
-      "hensachi": 37.7,
-      "rank": 48
+      "hensachi": 38.6,
+      "rank": 47
     }
   ]
 }
